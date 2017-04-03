@@ -1,1 +1,4 @@
-Sidebar
+# Contents
+
+- [[Home|Home]]
+  - [[Home|Home]]

@@ -1,4 +1,4 @@
 # Contents
 
 - [[Home|Home]]
-  - [[Home|Home]]
+  - [[Another Page|Another_Page]]

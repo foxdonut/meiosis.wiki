@@ -42,5 +42,5 @@ updates.
   - Components signal updates by pushing model-changing functions onto a stream.
   - Thus, the top-level code is always aware of model updates. It automatically re-renders the view
   after each model update.
-  - The [ initial model ] - [ view ] - [ render ] - [ model update ] - [ view ] - [ render ] is the
+  - The [ initial model ] > [ view ] > [ render ] > [ model update ] > [ view ] > [ render ] is the
   reactive loop of our application.

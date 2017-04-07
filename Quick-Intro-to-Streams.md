@@ -26,7 +26,7 @@ Next, we'll render a number of `<div>`s within `app` to show output:
 ```javascript
 const element = document.getElementById("app");
 
-const total = 3;
+const total = 4;
 
 for (let n = 1; n <= total; n++) {
   element.innerHTML = element.innerHTML +
@@ -192,7 +192,17 @@ returns the total.
 
 This time, we will see `0 4 -2 8 13` in the output.
 
+You can see the full code example and experiment with it on
+[this codepen](https://codepen.io/foxdonut/pen/VpgrLg?editors=0010).
+
+## Principles / Takeaways
+
+- Create a stream with `flyd.stream()`.
+- Call `fn` for every value of the stream with `s.map(fn)`.
+- Call `fn` for latest cumulative result and next value with `flyd.scan(fn, initial, s)`.
+- Result of `scan` is a stream of latest cumulative results.
+
 ## We Are Ready For Meiosis
 
 Whew! I promise there will be a lot less theory from here on out. I just needed to make sure that we looked at streams,
-`map`, and `scan`, because we will use them to set up Meiosis.
+`map`, and `scan`, because we will use them to [set up Meiosis](./The-Fundamental-Setup.md).

@@ -1,5 +1,6 @@
 # The Fundamental Meiosis Setup
 
+We now have an understanding of [streams](./Quick-Intro-to-Streams.md).
 In this section, we will build the fundamental Meiosis setup. As you will see, it's very simple. It's the starting
 point for data flow management. After this, we can further improve the setup in various ways, but there isn't a
 single "best" way because that depends on each project, developer preferences, and so on. That's the good news about
@@ -90,6 +91,9 @@ virtual DOM library's render function.
 
 Now, you will see the Temperature initially at 20, and go up by 1 every time you press the `Increase` button.
 
+You can see the full code example and experiment with it on
+[this codepen](https://codepen.io/foxdonut/pen/ryPWKm?editors=0010).
+
 ## Principles / Takeaways
 
 You've seen a simple example of the Meiosis setup. Here are some takeaway principles:
@@ -101,3 +105,7 @@ of streams is _simple_ and _minimal_.
 - Views are just functions of `(model, update)`.
 - The only dependencies are a stream library of your choice, and a virtual DOM library of your choice.
 - Meiosis is just a setup here, there is no dependency on a Meiosis library.
+
+## Up Next
+
+Next, we'll look at [basic components](./Basic-Components.md).

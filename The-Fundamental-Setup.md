@@ -86,11 +86,7 @@ by `scan`ning the model updates, and a re-rendering of the view by `map`ping the
 virtual DOM library's render function.
 
 > Note that the last line of code is the only change you need to make to use a different virtual DOM library (besides
-    changing the view function of course.) For example, with Mithril you would use
-
- > ```javascript
-   models.map(model => m.render(element, view(model, update)));
-   ```
+    changing the view function of course.) For example, with Mithril you would use `models.map(model => m.render(element, view(model, update)));`
 
 Now, you will see the Temperature initially at 20, and go up by 1 every time you press the `Increase` button.
 

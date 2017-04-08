@@ -1,6 +1,6 @@
 # The Fundamental Meiosis Setup
 
-We now have an understanding of [streams](./Quick-Intro-to-Streams.md).
+We now have an understanding of [streams](Quick-Intro-to-Streams).
 In this section, we will build the fundamental Meiosis setup. As you will see, it's very simple. It's the starting
 point for data flow management. After this, we can further improve the setup in various ways, but there isn't a
 single "best" way because that depends on each project, developer preferences, and so on. That's the good news about

@@ -3,7 +3,7 @@
 The [Meiosis Tracer](https://github.com/foxdonut/meiosis-tracer) is a tool to observe, rewind, and replay streams
 and see the results in the view. It's quite useful when developing and debugging an application.
 
-Let's add the tracer to our [previous example](./Separate-Updates-from-Actions.md).
+Let's add the tracer to our [previous example](Separate-Updates-from-Actions).
 
 ## Tracing Streams
 

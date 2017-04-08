@@ -1,6 +1,6 @@
 # Separating Updates from Actions
 
-In the [Basic Components section](./Basic-Components.md), we created actions like so:
+In the [Basic Components section](Basic-Components), we created actions like so:
 
 ```javascript
 const createActions = update => ({

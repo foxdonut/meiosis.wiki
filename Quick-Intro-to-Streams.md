@@ -6,6 +6,12 @@ stream operators, don't worry! The use of streams in Meiosis is _minimal_ and _s
 operators (`map` and `scan`), and you only need to use them in one place: at the top-level setup code. All of the rest
 of the code does _not_ depend on streams.
 
+## Resources
+
+- [screencast for this section]()
+- [codepen for this section](https://codepen.io/foxdonut/pen/VpgrLg?editors=0010)
+- [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
+
 ## A Flyd on the Wall
 
 In Meiosis, I use [Flyd](https://github.com/paldepind/flyd) because it is just like the use of streams in Meiosis:

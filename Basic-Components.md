@@ -1,6 +1,6 @@
 # Basic Components
 
-After looking at [the fundamental Meiosis setup](./The-Fundamental-Setup.md), let's write some basic components.
+After looking at [the fundamental Meiosis setup](The-Fundamental-Setup), let's write some basic components.
 
 We'll continue our simple Temperature example by adding a field to indicate an entry number, and another field for the
 date. A Save button will record the data. To keep things simple, "recording" the data will only consist of showing a
@@ -183,4 +183,4 @@ You can see the full code example and experiment with it on
 
 ## Up Next
 
-In the next section, we'll look at [separating updates from actions](./Separate-Updates-from-Actions.md).
+In the next section, we'll look at [separating updates from actions](Separate-Updates-from-Actions).

@@ -108,4 +108,4 @@ You can see the full code example and experiment with it on
 ## Up Next
 
 In the next series, we'll look at an approach that makes components more self-contained and reusable. But before we
-start on that, let's look at the [Meiosis Tracer](./Using-the-Tracer.md).
+start on that, let's look at the [Meiosis Tracer](Using-the-Tracer).

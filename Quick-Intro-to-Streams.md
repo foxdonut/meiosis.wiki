@@ -205,4 +205,4 @@ You can see the full code example and experiment with it on
 ## We Are Ready For Meiosis
 
 Whew! I promise there will be a lot less theory from here on out. I just needed to make sure that we looked at streams,
-`map`, and `scan`, because we will use them to [set up Meiosis](./The-Fundamental-Setup.md).
+`map`, and `scan`, because we will use them to [set up Meiosis](The-Fundamental-Setup).

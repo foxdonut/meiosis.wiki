@@ -108,4 +108,4 @@ of streams is _simple_ and _minimal_.
 
 ## Up Next
 
-Next, we'll look at [basic components](./Basic-Components.md).
+Next, we'll look at [basic components](Basic-Components).

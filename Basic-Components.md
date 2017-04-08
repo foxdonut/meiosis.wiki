@@ -183,4 +183,4 @@ You can see the full code example and experiment with it on
 
 ## Up Next
 
-In the next section, we'll look at [separating updates from actions]().
+In the next section, we'll look at [separating updates from actions](./Separate-Updates-from-Actions.md).

@@ -6,6 +6,9 @@ point for data flow management. After this, we can further improve the setup in 
 single "best" way because that depends on each project, developer preferences, and so on. That's the good news about
 the setup: there is a foundation, but you are free to adapt it to what works best for you.
 
+Also, know that the setup code is something you write just once for your web application. It is the top-level glue
+code that wires up a reactive loop through which our data will flow, and by which our UI automatically refreshes.
+
 ## The Top-Level Model
 
 The first thing we'll do in Meiosis is have a _single source of truth_. This is the top-level model. This model

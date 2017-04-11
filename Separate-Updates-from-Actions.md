@@ -1,5 +1,14 @@
 # Separating Updates from Actions
 
+In this section, we'll look at separating the code that updates the model from the actions that are used by
+the view.
+
+## Resources
+
+- screencast for this section (coming soon)
+- [codepen for this section](http://codepen.io/foxdonut/pen/GWeOpL?editors=0010)
+- [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
+
 In the [Basic Components section](Basic-Components), we created actions like so:
 
 ```javascript

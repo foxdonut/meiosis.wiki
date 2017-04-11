@@ -6,6 +6,12 @@ We'll continue our simple Temperature example by adding a field to indicate an e
 date. A Save button will record the data. To keep things simple, "recording" the data will only consist of showing a
 confirmation message such as "Entry #1 on 2017-04-07: Temperature: 22°C".
 
+## Resources
+
+- screencast for this section (coming soon)
+- [codepen for this section](https://codepen.io/foxdonut/pen/QpojJg?editors=0010)
+- [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
+
 ## Components are just Functions
 
 I use the term "components", which means so many, many different things to different people, contexts, frameworks,

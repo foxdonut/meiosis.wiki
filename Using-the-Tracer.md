@@ -5,6 +5,12 @@ and see the results in the view. It's quite useful when developing and debugging
 
 Let's add the tracer to our [previous example](Separate-Updates-from-Actions).
 
+## Resources
+
+- screencast for this section (coming soon)
+- [codepen for this section](http://codepen.io/foxdonut/pen/EWMbep?editors=0010)
+- [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
+
 ## Tracing Streams
 
 Up to now, we haven't needed anything from Meiosis itself as a library. To use the tracer, we'll need to import

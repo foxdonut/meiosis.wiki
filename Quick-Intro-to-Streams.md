@@ -8,7 +8,7 @@ of the code does _not_ depend on streams.
 
 ## Resources
 
-- [screencast for this section]()
+- [screencast for this section](https://youtu.be/ScZkfNtQ58A)
 - [codepen for this section](https://codepen.io/foxdonut/pen/VpgrLg?editors=0010)
 - [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
 

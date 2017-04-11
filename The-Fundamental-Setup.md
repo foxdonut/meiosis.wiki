@@ -9,6 +9,12 @@ the setup: there is a foundation, but you are free to adapt it to what works bes
 Also, know that the setup code is something you write just once for your web application. It is the top-level glue
 code that wires up a reactive loop through which our data will flow, and by which our UI automatically refreshes.
 
+## Resources
+
+- [screencast for this section](https://youtu.be/-2KDYMmrTtc)
+- [codepen for this section](https://codepen.io/foxdonut/pen/ryPWKm?editors=0010)
+- [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
+
 ## The Top-Level Model
 
 The first thing we'll do in Meiosis is have a _single source of truth_. This is the top-level model. This model

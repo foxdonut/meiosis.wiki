@@ -72,7 +72,8 @@ const createUpdates = update => ({
 });
 ```
 
-This looks very similar to our previous function, except that it is not tied to browser events.
+This looks very similar to our previous function, except that it is not tied to browser events. The code focuses
+only on performing model updates.
 
 ## Actions
 

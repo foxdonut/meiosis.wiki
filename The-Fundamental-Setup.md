@@ -12,6 +12,7 @@ code that wires up a reactive loop through which our data will flow, and by whic
 ## Resources
 
 - [screencast for this section](https://youtu.be/-2KDYMmrTtc)
+[![screencast: The Fundamental Setup](https://img.youtube.com/vi/-2KDYMmrTtc/0.jpg)](https://www.youtube.com/watch?v=-2KDYMmrTtc)
 - [codepen for this section](https://codepen.io/foxdonut/pen/ryPWKm?editors=0010)
 - [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
 

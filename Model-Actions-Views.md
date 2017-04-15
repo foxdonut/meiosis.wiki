@@ -1,6 +1,7 @@
-# Basic Components
+# Model, Actions, Views
 
-After looking at [the fundamental Meiosis setup](The-Fundamental-Setup), let's write some basic components.
+After looking at [the fundamental Meiosis setup](The-Fundamental-Setup), let's look at one way of structuring
+code: with model, actions, and views.
 
 We'll continue our simple Temperature example by adding a field to indicate an entry number, and another field for the
 date. A Save button will record the data. To keep things simple, "recording" the data will only consist of showing a
@@ -12,18 +13,10 @@ confirmation message such as "Entry #1 on 2017-04-07: Temperature: 22°C".
 - [codepen for this section](https://codepen.io/foxdonut/pen/QpojJg?editors=0010)
 - [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
 
-## Components are just Functions
-
-I use the term "components", which means so many, many different things to different people, contexts, frameworks,
-and libraries.
-
-I want to make it clear before going further that what I refer to in Meiosis as "components" are really just
-_functions_. Simple functions, or functions that return other functions, but just functions nonetheless.
-
-Nevertheless, I use "components" because "functions" is too generic. I call "components" the logical building
-blocks that are assembled together to create a web application.
-
 ## Model
+
+Previously, the model was just a `value` property for the temperature. Now that we want to add other fields,
+we'll need the model to have a little bit more structure. We'll need properties for each part, with nested properties.
 
 Our top-level model now looks like this:
 
@@ -66,12 +59,15 @@ const view = (model, update) => {
 };
 ```
 
-Now, please keep in mind that there are different ways to structure your code. If it suits you to use the style above
-(keep everything together), go ahead. In these next few sections we will look at other structures. Each has its
-advantages and drawbacks, and the "best" one depends on your application and your preference. Remember that I am not
-advocating any specific structure. It's your choice!
+Now, please keep in mind that there are different ways to structure code. In the next sections we will look
+at a few options. Each has its advantages and drawbacks, and the "best" one depends on your application and
+your preference. Remember that I am not advocating any specific structure. It's your choice! The good news is
+that either way, it's nothing complicated -- we'll just be using functions.
 
-Here, we will look at creating a single, top-level "actions" object:
+In this section, we will look at defining the model in a single place, creating a single, top-level
+"actions" object, and separate functions for views.
+
+Here is the function that creates the actions:
 
 ```javascript
 const createActions = update => ({
@@ -107,7 +103,11 @@ const createActions = update => ({
 ```
 
 This function creates and returns an actions object, given the `update` callback. This is the same callback that we
-previously used - that is, the stream of model update functions.
+previously used -- that is, the stream of model update functions.
+
+We have actions to edit the entry and date values. We have our previous `increase` action to increase the
+temperature value, and finally the `save` action which shows the confirmation value and clears out the
+values.
 
 As you can see, the actions are designed for convenient use by the views. If no parameters are needed, views can refer
 to the action such as `onClick={actions.save}`. If the action needs a parameter, the view can pass it, for example
@@ -120,7 +120,7 @@ components, don't worry, we'll be looking at that too.
 
 ## Views
 
-The views are our "components": simple functions that receive the `model` and the `actions` object:
+The views are simple functions that receive the `model` and the `actions` object:
 
 ```javascript
 const entry = (model, actions) => (
@@ -153,7 +153,7 @@ const temperature = (model, actions) => (
 You can see how extracting out the actions has simplified the view code. These functions simply render the view from
 the model and trigger model updates by calling actions.
 
-Our top level view function follows the same pattern, but it also refers to the other components. Rendering them is just
+Our top level view function follows the same pattern, but it also refers to the other views. Rendering them is just
 a matter of calling them - they are functions, after all.
 
 ```javascript
@@ -195,7 +195,7 @@ You can see the full code example and experiment with it on
 - We can simplify view code by separating out actions that trigger updates.
 - What we are doing only involves structuring simple functions.
 - At this point, each component gets passed the whole model and all the actions.
-- Advantage: the code is simple: all actions in one place.
+- Advantage: the code is simple: all actions in one place, model completely defined in one place.
 - Drawback: less encapsulation: each component is just the view function, and is not self-contained.
 
 ## Up Next

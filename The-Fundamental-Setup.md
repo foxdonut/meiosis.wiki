@@ -118,4 +118,4 @@ of streams is _simple_ and _minimal_.
 
 ## Up Next
 
-Next, we'll look at [basic components](Basic-Components).
+Next, we'll look at one way of structuring code, with [model, actions, and views](Model-Actions-Views).

@@ -9,7 +9,7 @@ the view.
 - [codepen for this section](http://codepen.io/foxdonut/pen/GWeOpL?editors=0010)
 - [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
 
-In the [Basic Components section](Basic-Components), we created actions like so:
+In the [Model, Actions, Views section](Model-Actions-Views), we created actions like so:
 
 ```javascript
 const createActions = update => ({

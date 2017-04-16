@@ -37,9 +37,11 @@ const createActions = update => ({
 That's fine. But, we might like to separate the two concerns that are both included in the actions above:
 
 - Dealing with browser events (`evt`)
-- Preparing the model updates.
+- Performing the model updates.
 
-In other words, we can decouple the model updates from the details of dealing with browser events.
+In other words, we can decouple the model updates from the details of dealing with browser events. This will make
+the model updates easier to reuse and test. Furthermore, actions can also perform other tasks, such as AJAX
+requests, before calling model update functions.
 
 ## Updates
 
@@ -112,7 +114,7 @@ You can see the full code example and experiment with it on
 ## Principles / Takeaways
 
 - We can decouple the model update code from browser events by separating updates from actions.
-- Advantage: the model update code is not tied to browser events.
+- Advantage: the model update code is not tied to browser events, making the functions easier to reuse.
 - Drawback: we have a bit more code from creating an updates object and an actions object.
 
 ## Up Next

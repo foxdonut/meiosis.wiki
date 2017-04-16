@@ -9,7 +9,6 @@ confirmation message such as "Entry #1 on 2017-04-07: Temperature: 22°C".
 
 ## Resources
 
-- screencast for this section (coming soon)
 - [screencast for this section](https://youtu.be/XpR1Tb6lWQE)
 [![screencast: The Fundamental Setup](https://img.youtube.com/vi/XpR1Tb6lWQE/0.jpg)](https://www.youtube.com/watch?v=XpR1Tb6lWQE)
 - [codepen for this section](https://codepen.io/foxdonut/pen/QpojJg?editors=0010)

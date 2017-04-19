@@ -9,7 +9,7 @@ Let's add the tracer to our [previous example](Separate-Updates-from-Actions).
 
 - [screencast for this section](https://youtu.be/jaEsbyvx5RM)
 [![screencast: The Fundamental Setup](https://img.youtube.com/vi/jaEsbyvx5RM/0.jpg)](https://www.youtube.com/watch?v=jaEsbyvx5RM)
-- [codepen for this section](http://codepen.io/foxdonut/pen/EWMbep?editors=0010)
+- [codepen for this section](http://codepen.io/foxdonut/pen/oZVWEo?editors=0010)
 - [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
 
 ## Tracing Streams

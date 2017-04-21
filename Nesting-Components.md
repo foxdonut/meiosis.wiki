@@ -1,8 +1,8 @@
 # Nesting Components
 
-So far, we've been using a single `updates` object and a single `actions` object. We've been passing all of
-the model to every view function. This can be fine for some applications, but we might like to make
-components more self-contained.
+[So far](Separate-Updates-from-Actions), we've been using a single `updates` object and a single
+`actions` object. We've been passing all of the model to every view function. This can be fine for
+some applications, but we might like to make components more self-contained.
 
 ## Resources
 

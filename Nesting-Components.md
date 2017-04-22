@@ -433,6 +433,6 @@ specific parent model structure.
 
 ## Up Next
 
-In the next section, we'll look at how we can nest components using a path with multiple levels
-(such as `temperature.air`). We'll also see how that enables us to reuse a component multiple times
-in the same application.
+In the [next section](Reusing-Components), we'll look at how we can nest components using a path with
+multiple levels (such as `temperature.air`). We'll also see how that enables us to reuse a component
+multiple times in the same application.

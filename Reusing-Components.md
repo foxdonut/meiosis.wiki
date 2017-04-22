@@ -54,8 +54,18 @@ const nest = (update, path) => modelUpdate =>
   update(model => _.set(model, path, modelUpdate(_.get(model, path))));
 ```
 
-Now, we can use `nest` with paths of multiple levels, either with a string such as `"temperature.air"`,
-or with an array such as `["temperature", "air"]`.
+This sets the model at `path` with the result of calling `modelUpdate` with the submodel at `path`.
+Now, because Lodash supports this, we can use `nest` with paths of multiple levels, either with a string
+such as `"temperature.air"`, or with an array such as `["temperature", "air"]`.
+
+It turns out that Lodash has a method for setting an object at `path` with the result of calling a
+function with the submodel at `path`: [_.update](https://lodash.com/docs/4.17.4#update). Our `nest`
+function becomes:
+
+```javascript
+const nest = (update, path) => modelUpdate =>
+  update(model => _.update(model, path, modelUpdate));
+```
 
 ## Reusing the Temperature Component
 
@@ -162,7 +172,7 @@ increase: value => update(model => {
 ```
 
 In this case, we are not just setting the value to a constant; we are _modifying_ it by
-increasing the current value by an amount. Lodash has an
+increasing the current value by an amount. As we saw earlier, Lodash has an
 [_.update](https://lodash.com/docs/4.17.4#update) function which is similar to `_.set`,
 but sets the value using a function that automatically gets passed the current value of
 the property. So, instead of
@@ -179,6 +189,7 @@ increase: value => update(model => _.update(model, "value", _.partial(_.add, val
 
 We wouldn't even have to use [_.partial](https://lodash.com/docs/4.17.4#partial)
 if we switched to the [FP version of Lodash](https://github.com/lodash/lodash/wiki/FP-Guide).
+We'll explore Lodash FP in the next part of Meiosis.
 We will also be looking at [Ramda](http://ramdajs.com),
 [Immutable](https://facebook.github.io/immutable-js/), and
 [partial.lenses](https://github.com/calmm-js/partial.lenses).

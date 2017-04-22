@@ -13,6 +13,7 @@
   1. [Assembling Components](Assembling-Components)
   1. [DRY Nesting](DRY-Nesting)
 - Part 3: Nesting Strategies
+  1. Lodash FP
   1. Immutable
   1. Ramda
   1. partial.lenses

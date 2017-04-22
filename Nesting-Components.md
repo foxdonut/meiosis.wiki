@@ -8,7 +8,7 @@ some applications, but we might like to make components more self-contained.
 
 - [screencast for this section](https://youtu.be/8bNIkIgzKqw)
 [![screencast: Nesting Components](https://img.youtube.com/vi/8bNIkIgzKqw/0.jpg)](https://www.youtube.com/watch?v=8bNIkIgzKqw)
-- [codepen for this section](https://codepen.io/foxdonut/pen/?editors=0010)
+- [codepen for this section](https://codepen.io/foxdonut/pen/XMQJvv?editors=0010)
 - [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
 
 ## Components are just Functions

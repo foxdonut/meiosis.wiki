@@ -14,9 +14,9 @@
   1. [DRY Nesting](DRY-Nesting)
 - Part 3: Nesting Strategies
   1. Lodash FP
-  1. Immutable
   1. Ramda
   1. partial.lenses
+  1. Immutable
 - Part 4: Performance
   1. Using React
   1. PureComponent

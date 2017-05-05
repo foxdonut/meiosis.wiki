@@ -7,8 +7,8 @@ of on every re-render.
 
 ## Resources
 
-- [screencast for this section](https://youtu.be/)
-[![screencast: Assembling Components](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+- [screencast for this section](https://youtu.be/kfLE_K_BjIY)
+[![screencast: Assembling Components](https://img.youtube.com/vi/kfLE_K_BjIY/0.jpg)](https://www.youtube.com/watch?v=kfLE_K_BjIY)
 - [codepen for this section](https://codepen.io/foxdonut/pen/dvLMPO?editors=0010)
 - [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
 

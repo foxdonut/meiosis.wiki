@@ -5,8 +5,8 @@ the view function. Now, let's eliminate the duplication of specifying the nestin
 
 ## Resources
 
-- [screencast for this section](https://youtu.be/)
-[![screencast: Assembling Components](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+- [screencast for this section](https://youtu.be/0f2bFAcol4k)
+[![screencast: DRY Nesting](https://img.youtube.com/vi/0f2bFAcol4k/0.jpg)](https://www.youtube.com/watch?v=0f2bFAcol4k)
 - [codepen for this section](https://codepen.io/foxdonut/pen/LyNWpM?editors=0010)
 - [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
 ## Don't Repeat Yourself

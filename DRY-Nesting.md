@@ -9,6 +9,7 @@ the view function. Now, let's eliminate the duplication of specifying the nestin
 [![screencast: DRY Nesting](https://img.youtube.com/vi/0f2bFAcol4k/0.jpg)](https://www.youtube.com/watch?v=0f2bFAcol4k)
 - [codepen for this section](https://codepen.io/foxdonut/pen/LyNWpM?editors=0010)
 - [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
+
 ## Don't Repeat Yourself
 
 _Don't Repeat Yourself_, or _DRY_, is the idea of not having to repeat code that needs to match. When

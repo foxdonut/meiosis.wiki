@@ -1,0 +1,16 @@
+# Lodash FP
+
+## Resources
+
+- [screencast for this section](https://youtu.be/)
+[![screencast: DRY Nesting](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+- [codepen for this section](https://codepen.io/foxdonut/pen/ZKQrwb?editors=0010)
+- [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
+
+## Principles / Takeaways
+
+
+
+## Up Next
+
+[Immutable](https://facebook.github.io/immutable-js/).

@@ -1,4 +1,6 @@
-# Lodash FP
+# partial.lenses
+
+[partial.lenses](https://github.com/calmm-js/partial.lenses)
 
 ## Resources
 

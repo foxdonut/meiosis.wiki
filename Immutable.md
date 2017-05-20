@@ -1,4 +1,6 @@
-# Lodash FP
+# Immutable
+
+[Immutable](https://facebook.github.io/immutable-js/).
 
 ## Resources
 

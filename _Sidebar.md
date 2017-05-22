@@ -17,12 +17,12 @@
   1. [Ramda](Ramda)
   1. [partial.lenses](Partial-Lenses)
   1. [Immutable](Immutable)
-- Part 4: Performance
+- Part 4: Routing
+- Part 5: Validation
+- Part 6: Performance
   1. Using React
   1. PureComponent
   1. Using Mithril
   1. onbeforeupdate
-- Part 5: Validation
-- Part 6: Routing
 - Part 7: Working with UI Libraries
 - Part 8: Events

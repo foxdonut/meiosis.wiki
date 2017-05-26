@@ -19,7 +19,7 @@ Meiosis and call its `trace` function. That will set up communication between th
 stream values and allows us to rewind, replay, and even type in stream values directly, all the while automatically
 refreshing the view so that we can see the results.
 
-You can see the tracer on [this codepen](http://codepen.io/foxdonut/pen/EWMbep?editors=0010).
+You can see the tracer on [this codepen](http://codepen.io/foxdonut/pen/oZVWEo?editors=0010).
 
 To trace streams, we need to import the Meiosis library and call the `trace` function, passing the `update` stream
 and a `dataStreams` array of streams to trace:
@@ -38,7 +38,7 @@ displays the Tracer UI in Chrome's DevTools.
 
 ## Using Meiosis Tracer
 
-Let's start with the first option. If you open the [codepen](http://codepen.io/foxdonut/pen/EWMbep?editors=0010)
+Let's start with the first option. If you open the [codepen](http://codepen.io/foxdonut/pen/oZVWEo?editors=0010)
 and click on Settings, then select JavaScript, you'll see that we've imported Meiosis and Meiosis-Tracer.
 
 Next, in the HTML, we've added a `<div>` where the tracer will be displayed. We've styled it to appear in the top

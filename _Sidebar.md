@@ -17,8 +17,13 @@
   1. [Ramda](Ramda)
   1. [partial.lenses](Partial-Lenses)
   1. [Immutable](Immutable)
-- Part 4: Routing
-- Part 5: Validation
+- Part 4: Validation
+- Part 5: Routing
+  1. [Page Navigation](Page-Navigation)
+  1. [Adding Routes](Adding-Routes)
+  1. [Route Sync](Route-Sync)
+  1. [Universal-Router](Universal-Router)
+  1. [Mithril Router](Mithril-Router)
 - Part 6: Performance
   1. Using React
   1. PureComponent

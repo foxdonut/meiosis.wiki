@@ -15,7 +15,7 @@ another, without using any routes. Adding routes will come in the [next section]
 
 The example we'll use for this part of the tutorial is a simple application with page navigation.
 
-
+[[images/page-navigation.png|alt=PageNavigation]]
 
 ## Principles / Takeaways
 

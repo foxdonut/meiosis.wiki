@@ -13,9 +13,11 @@ another, without using any routes. Adding routes will come in the [next section]
 
 ## The Example
 
-The example we'll use for this part of the tutorial is a simple application with page navigation.
+The example we'll use for this part of the tutorial is a simple application with page navigation, shown
+below.
 
 [[https://raw.githubusercontent.com/foxdonut/meiosis/master/images/page-navigation-01.png|alt=PageNavigation]]
+[[https://raw.githubusercontent.com/foxdonut/meiosis/master/images/page-navigation-02.gif|alt=PageNavigation]]
 
 ## Principles / Takeaways
 

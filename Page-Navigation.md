@@ -15,7 +15,7 @@ another, without using any routes. Adding routes will come in the [next section]
 
 The example we'll use for this part of the tutorial is a simple application with page navigation.
 
-[[https://github.com/foxdonut/meiosis/blob/master/images/page-navigation-01.png|alt=PageNavigation]]
+[[https://raw.githubusercontent.com/foxdonut/meiosis/master/images/page-navigation-01.png|alt=PageNavigation]]
 
 ## Principles / Takeaways
 

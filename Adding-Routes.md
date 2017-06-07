@@ -7,8 +7,8 @@ route change or an event.
 
 ## Resources
 
-- [screencast for this section](https://youtu.be/)
-[![screencast: Adding Routes](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+- [screencast for this section](https://youtu.be/EIt3a9Yb_50)
+[![screencast: Adding Routes](https://img.youtube.com/vi/EIt3a9Yb_50/0.jpg)](https://www.youtube.com/watch?v=EIt3a9Yb_50)
 - [code for this section](http://plnkr.co/edit/ymY274?p=preview)
 - [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
 

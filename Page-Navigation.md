@@ -6,8 +6,8 @@ another, without using any routes. Adding routes will come in the [next section]
 
 ## Resources
 
-- [screencast for this section](https://youtu.be/)
-[![screencast: Page Navigation](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+- [screencast for this section](https://youtu.be/https://youtu.be/AbqPpAwGbRs)
+[![screencast: Page Navigation](https://img.youtube.com/vi/https://youtu.be/AbqPpAwGbRs/0.jpg)](https://www.youtube.com/watch?v=https://youtu.be/AbqPpAwGbRs)
 - [code for this section](http://plnkr.co/edit/sqNWoO?p=preview)
 - [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
 

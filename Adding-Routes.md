@@ -27,7 +27,7 @@ The routes that we'll set up are as follows:
 
 - `/` for the home page
 - `/coffee` for the coffee page
-- `/coffee/:id` for the coffee page with a coffee id
+- `/coffee/:id?` for the coffee page with an _optional_ coffee id
 - `/books` for the books page
 - `/books/:id` for the book summary page with a book id
 - `/books/:id/details` for the book details page with a book id.

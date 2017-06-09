@@ -21,7 +21,7 @@ it supports widely common route patterns, such as `/:id` for parameters and `/:i
 optional parameters.
 
 In a [later section](Universal-Router), we'll also look at another routing library,
-[universal-router](https://github.com/kriasoft/universal-router).
+[universal-router](https://www.kriasoft.com/universal-router/).
 
 The routes that we'll set up are as follows:
 

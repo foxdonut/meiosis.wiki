@@ -98,4 +98,4 @@ stream of models.
 ## Up Next
 
 We've been using url-mapper in this example. In the [next section](Universal-Router) we'll try
-out another library, [universal-router](https://github.com/kriasoft/universal-router).
+out another library, [universal-router](https://www.kriasoft.com/universal-router/).

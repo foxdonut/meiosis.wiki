@@ -15,4 +15,5 @@
 
 ## Up Next
 
-[Immutable](https://facebook.github.io/immutable-js/).
+[Immutable](https://facebook.github.io/immutable-js/) is the model library we'll explore in the
+[last section](Immutable) of this part of the Meiosis tutorial.

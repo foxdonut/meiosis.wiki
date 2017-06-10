@@ -221,5 +221,5 @@ style code.
 
 ## Up Next
 
-Having learned these functional programming concepts, next we'll look at
+Having learned these functional programming concepts, [next](Ramda) we'll look at
 [Ramda](http://ramdajs.com), another library with excellent functional programming support.

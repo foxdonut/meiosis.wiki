@@ -13,15 +13,15 @@
   1. [Assembling Components](Assembling-Components)
   1. [DRY Nesting](DRY-Nesting)
 - Part 3: Model and Nesting Strategies
-  1. [Lodash FP](Lodash-FP)
-  1. [Ramda](Ramda)
-  1. [partial.lenses](Partial-Lenses)
-  1. [Immutable](Immutable)
+  1. [Lodash FP](Lodash-FP) _screencast coming soon_
+  1. Ramda
+  1. partial.lenses
+  1. Immutable
 - Part 4: Validation
   1. _Coming Soon_
 - Part 5: Routing
   1. [Page Navigation](Page-Navigation)
   1. [Adding Routes](Adding-Routes)
-  1. [Route Sync](Route-Sync)
-  1. [Universal-Router](Universal-Router)
-  1. [Mithril Router](Mithril-Router)
+  1. [Route Sync](Route-Sync) _screencast coming soon_
+  1. [Universal-Router](Universal-Router) _screencast coming soon_
+  1. [Mithril Router](Mithril-Router) _screencast coming soon_

@@ -51,34 +51,98 @@ editEntryValue: R.compose(update, R.assoc("value"))
 
 `R.compose` calls functions right-to-left, passing the result of one function to the next.
 
-## Lenses
+## Using Lenses
+
+With Lodash-FP, we used `_.update` to update a value using a function:
 
 ```javascript
 increase: value => update(_.update("value", _.add(value))),
 ```
 
-```javascript
-//increase: value => update(model => R.over(R.lensProp("value"), R.add(value), model)),
-//increase: value => update(R.over(R.lensProp("value"), R.add(value))),
-increase: R.compose(update, R.over(R.lensProp("value")), R.add),
-```
+Recall that this is the equivalent of
 
 ```javascript
-const nest = (update, path) => modelUpdate => update(_.update(path, modelUpdate));
+increase: value => update(model => _.set("value", _.add(value, _.get("value", model)), model))
 ```
 
-```javascript
-const nest = (update, path) => R.compose(update, R.over(R.lensPath(path)));
-```
+With Ramda, the equivalent of `_.update` is `R.over`. Instead of just specifying a property,
+though, `R.over` expects a [lens](http://ramdajs.com/docs/#lens). In short, a lens is a way of
+getting and setting a value on an object. For example, a lens for a nested property can be
+created with `R.lensProp("property")`, and for a more deeply nested property,
+`R.lensPath(["nested", "property"])`.
+
+Once we've created a lens, we pass it to `R.over` to update the lens target with a function:
 
 ```javascript
-return _.flow([_.get(path), view]);
+increase: value => update(model => R.over(R.lensProp("value"), R.add(value), model))
 ```
 
+Notice that again, `model` is passed as the last argument to the function. Remember that when
+we have `x => f(x)`, we can make this more concise with the point-free form, `f`. So, we
+can write:
+
 ```javascript
-// return model => view(R.path(path, model));
-return R.compose(view, R.path(path));
+increase: value => update(R.over(R.lensProp("value"), R.add(value)))
 ```
+
+The result of `R.add()` is passed to `R.over()`, which is then passed to `update`. We can
+use function composition:
+
+```javascript
+increase: value => R.compose(update, R.over(R.lensProp("value")), R.add(value))
+```
+
+Now `value` is passed as the last argument, so we can use the point-free form:
+
+```javascript
+increase: R.compose(update, R.over(R.lensProp("value")), R.add)
+```
+
+These functional programming constructs can be very nice, but perhaps harder to decipher when
+we're not used to them. It's up to you to decide how "far" to go. The more concise form is
+arguably more elegant, but less explicit as to what is going on.
+
+## Nesting Functions
+
+Our nesting function applies the model update to a nested path:
+
+```javascript
+const nest = (update, path) => modelUpdate =>
+  update(model => {
+    model[path] = modelUpdate(model[path]);
+    return model;
+  });
+```
+
+Putting together `R.lensPath`, `R.over`, `R.compose`, and point-free, we can write:
+
+```javascript
+const nest = (update, path) =>
+  modelUpdate => update(model => R.over(R.lensPath(path), modelUpdate, model)));
+
+const nest = (update, path) =>
+  modelUpdate => update(R.over(R.lensPath(path), modelUpdate)));
+
+const nest = (update, path) =>
+  modelUpdate => R.compose(update, R.over(R.lensPath(path)))(modelUpdate);
+
+const nest = (update, path) =>
+  R.compose(update, R.over(R.lensPath(path)));
+```
+
+Similarly, we can write our `nestComponent` function:
+
+```javascript
+const nestComponent = (create, update, path) => {
+  const view = create(nest(update, path));
+
+  // return model => view(R.path(path, model));
+  // return model => R.compose(view, R.path(path))(model);
+  return R.compose(view, R.path(path));
+};
+```
+
+We can now use our `nestComponent` function by specifying the path as an array:
 
 ```javascript
 entry: nestComponent(entry.create, update, ["entry"]),
@@ -91,7 +155,10 @@ temperature: {
 
 ## Principles / Takeaways
 
-
+- Ramda is another nice library for functional programming.
+- Functions in Ramda are curried and data-last.
+- The Meiosis pattern makes it possible, _but not required_, to use functional programming
+concepts.
 
 ## Up Next
 

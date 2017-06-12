@@ -14,7 +14,7 @@
   1. [DRY Nesting](DRY-Nesting)
 - Part 3: Model and Nesting Strategies
   1. [Lodash FP](Lodash-FP) _screencast coming soon_
-  1. Ramda _coming soon_
+  1. [Ramda](Ramda) _screencast coming soon_
   1. partial.lenses _coming soon_
   1. Immutable _coming soon_
 - Part 4: Validation

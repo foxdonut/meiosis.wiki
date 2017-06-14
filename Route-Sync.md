@@ -6,8 +6,8 @@ browser's location bar. We'll look at how to fix this so that the routes are alw
 
 ## Resources
 
-- [screencast for this section](https://youtu.be/)
-[![screencast: Route Sync](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+- [screencast for this section](https://youtu.be/Oh_JUo1ZPtM)
+[![screencast: Route Sync](https://img.youtube.com/vi/Oh_JUo1ZPtM/0.jpg)](https://www.youtube.com/watch?v=Oh_JUo1ZPtM)
 - [code for this section](http://plnkr.co/edit/LDYWO2?p=preview)
 - [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
 

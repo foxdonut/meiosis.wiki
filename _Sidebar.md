@@ -22,6 +22,6 @@
 - Part 5: Routing
   1. [Page Navigation](Page-Navigation)
   1. [Adding Routes](Adding-Routes)
-  1. [Route Sync](Route-Sync) _screencast coming soon_
+  1. [Route Sync](Route-Sync)
   1. [Universal-Router](Universal-Router) _screencast coming soon_
   1. [Mithril Router](Mithril-Router) _screencast coming soon_

@@ -43,7 +43,7 @@ code to support nesting at multiple levels. Like everything else with Meiosis --
 Here, we'll use [Lodash](https://lodash.com). In the next part of the Meiosis series, we'll look at
 other options, including [Ramda](http://ramdajs.com),
 [Immutable](https://facebook.github.io/immutable-js/), and
-[partial.lenses](https://github.com/calmm-js/partial.lenses).
+[Partial Lenses](https://github.com/calmm-js/partial.lenses).
 
 Having loaded Lodash into our code example, we can now use its
 [set](https://lodash.com/docs/4.17.4#set) and [get](https://lodash.com/docs/4.17.4#get) methods to
@@ -192,7 +192,7 @@ if we switched to the [FP version of Lodash](https://github.com/lodash/lodash/wi
 We'll explore Lodash FP in the next part of Meiosis.
 We will also be looking at [Ramda](http://ramdajs.com),
 [Immutable](https://facebook.github.io/immutable-js/), and
-[partial.lenses](https://github.com/calmm-js/partial.lenses).
+[Partial Lenses](https://github.com/calmm-js/partial.lenses).
 
 ## Principles / Takeaways
 

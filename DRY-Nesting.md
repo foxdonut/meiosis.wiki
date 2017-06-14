@@ -117,5 +117,5 @@ in the [codepen for this section](https://codepen.io/foxdonut/pen/LyNWpM?editors
 
 This completes the part of Meiosis covering components. In the next part, we'll look at alternative
 strategies for nesting models: [Lodash FP](https://github.com/lodash/lodash/wiki/FP-Guide),
-[Ramda](http://ramdajs.com), [partial.lenses](https://github.com/calmm-js/partial.lenses), and
+[Ramda](http://ramdajs.com), [Partial Lenses](https://github.com/calmm-js/partial.lenses), and
 [Immutable](https://facebook.github.io/immutable-js/).

@@ -163,4 +163,4 @@ concepts.
 ## Up Next
 
 In the [next section](Partial-Lenses), we'll look at using
-[partial.lenses](https://github.com/calmm-js/partial.lenses).
+[Partial Lenses](https://github.com/calmm-js/partial.lenses).

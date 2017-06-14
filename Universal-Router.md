@@ -6,8 +6,8 @@ different library, namely [Universal Router](https://www.kriasoft.com/universal-
 
 ## Resources
 
-- [screencast for this section](https://youtu.be/)
-[![screencast: Universal Router](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
+- [screencast for this section](https://youtu.be/0mhpECObLdc)
+[![screencast: Universal Router](https://img.youtube.com/vi/0mhpECObLdc/0.jpg)](https://www.youtube.com/watch?v=0mhpECObLdc)
 - [code for this section](http://plnkr.co/edit/wgsjFi?p=preview)
 - [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
 

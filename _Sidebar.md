@@ -16,7 +16,7 @@
   1. [Lodash FP](Lodash-FP) _screencast coming soon_
   1. [Ramda](Ramda) _screencast coming soon_
   1. [Partial Lenses](Partial-Lenses) _screencast coming soon_
-  1. Immutable.js _coming soon_
+  1. [Immutable.js](Immutable) _screencast coming soon_
 - Part 4: Validation
   1. _Coming Soon_
 - Part 5: Routing

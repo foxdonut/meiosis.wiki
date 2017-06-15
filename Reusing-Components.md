@@ -156,7 +156,6 @@ editEntryValue: value => update(model => {
 
 we can write
 
-
 ```javascript
 editEntryValue: value => update(model => _.set(model, "value", value))
 ```

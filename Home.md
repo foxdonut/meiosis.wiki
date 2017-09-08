@@ -1,10 +1,13 @@
 # Welcome to the Meiosis Wiki!
 
 Meiosis is an architecture pattern to manage the data flow of your web applications. All you
-need to implement the pattern is a simple stream library and your favourite virtual-DOM
-library.
+is a simple stream library such as [Flyd](https://github.com/paldepind/flyd) or
+[Mithril Stream](https://mithril.js.org/stream.html) to implement the pattern.  Or, you could
+implement the pattern yourself with just a few lines of code.
+ _You do not need anything else, not even Meiosis itself._ Add your favourite virtual dom library
+(React, Mithril, Snabbdom, Inferno, Preact, etc.) and you are good to go.
 
-This Wiki contains short articles and screencasts explaining and demonstrating the Meiosis pattern.
+This Wiki contains short articles and examples explaining and demonstrating the Meiosis pattern.
 
 Use the sidebar on the right to navigate through content.
 
@@ -21,7 +24,8 @@ at any point in time.
 updates.
 
 - _Fractal architecture_:
-  - We build the UI with a tree components.
+  - A fractal architecture is possible, but not required.
+  - We can build the UI with a tree components.
   - Each component may use other components.
   - The top component is no different from the other components.
   - Components may be reused in multiple parts of the component tree.
@@ -51,7 +55,7 @@ updates.
   - Components signal updates by pushing model-changing functions onto a stream.
   - Thus, the top-level code is always aware of model updates. It automatically re-renders the view
   after each model update.
-  - The [ initial model ] > [ view ] > [ render ] > [ model update ] > [ view ] > [ render ] is the
-  reactive loop of our application.
+  - The [ initial model ] &rarr; [ render view ] &rarr; [ model update ] &rarr;
+  [ re-render view ] is the reactive loop of our application.
 
 

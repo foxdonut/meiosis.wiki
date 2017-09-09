@@ -1,5 +1,7 @@
 # Welcome to the Meiosis Wiki!
 
+> Meiosis is not a library. It's a simple pattern.
+
 Meiosis is an architecture pattern to manage the data flow of your web applications. All you
 is a simple stream library such as [Flyd](https://github.com/paldepind/flyd) or
 [Mithril Stream](https://mithril.js.org/stream.html) to implement the pattern.  Or, you could

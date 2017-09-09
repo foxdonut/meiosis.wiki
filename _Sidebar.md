@@ -12,10 +12,10 @@
   1. [Assembling Components](Assembling-Components)
   1. [DRY Nesting](DRY-Nesting)
 - Part 3: Model and Nesting Strategies
-  1. [Lodash FP](Lodash-FP) _screencast coming soon_
-  1. [Ramda](Ramda) _screencast coming soon_
-  1. [Partial Lenses](Partial-Lenses) _screencast coming soon_
-  1. [Immutable.js](Immutable) _screencast coming soon_
+  1. [Lodash FP](Lodash-FP)
+  1. [Ramda](Ramda)
+  1. [Partial Lenses](Partial-Lenses)
+  1. [Immutable.js](Immutable)
 - Part 4: Validation
   1. _Coming Soon_
 - Part 5: Routing

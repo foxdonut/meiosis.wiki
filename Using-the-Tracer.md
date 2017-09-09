@@ -3,12 +3,10 @@
 The [Meiosis Tracer](https://github.com/foxdonut/meiosis-tracer) is a tool to observe, rewind, and replay streams
 and see the results in the view. It's quite useful when developing and debugging an application.
 
-Let's add the tracer to our [previous example](Separate-Updates-from-Actions).
+Let's add the tracer to our [previous example](Components).
 
 ## Resources
 
-- [screencast for this section](https://youtu.be/jaEsbyvx5RM)
-[![screencast: The Fundamental Setup](https://img.youtube.com/vi/jaEsbyvx5RM/0.jpg)](https://www.youtube.com/watch?v=jaEsbyvx5RM)
 - [codepen for this section](http://codepen.io/foxdonut/pen/oZVWEo?editors=0010)
 - [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
 
@@ -92,5 +90,5 @@ units from the model! We'll be fixing that in the next part.
 
 ## Up Next
 
-This concludes the first part of the Meiosis tutorial. In the second part, we'll learn how to make components
-self-contained and reusable.
+This concludes the first part of the Meiosis tutorial. In the second part, we'll discuss
+reusable components.

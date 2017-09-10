@@ -7,10 +7,8 @@
   1. [Components](Components)
   1. [Using the Meiosis Tracer](Using-the-Tracer)
 - Part 2: Reusable Components
-  1. [Nesting Components](Nesting-Components)
   1. [Reusing Components](Reusing-Components)
-  1. [Assembling Components](Assembling-Components)
-  1. [DRY Nesting](DRY-Nesting)
+  1. [Eliminating Path Repetition](Eliminating-Path-Repetition)
 - Part 3: Model and Nesting Strategies
   1. [Lodash FP](Lodash-FP)
   1. [Ramda](Ramda)

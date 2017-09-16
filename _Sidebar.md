@@ -14,9 +14,7 @@
   1. [Ramda](Ramda)
   1. [Partial Lenses](Partial-Lenses)
   1. [Immutable.js](Immutable)
-- Part 4: Validation
-  1. _Coming Soon_
-- Part 5: Routing
+- Part 4: Routing
   1. [Page Navigation](Page-Navigation)
   1. [Adding Routes](Adding-Routes)
   1. [Route Sync](Route-Sync)

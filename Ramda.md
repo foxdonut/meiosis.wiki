@@ -19,8 +19,6 @@ And again, keep in mind that this is not a requirement for using Meiosis.
 
 ## Resources
 
-- [screencast for this section](https://youtu.be/)
-[![screencast: Ramda](https://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=)
 - [codepen for this section](https://codepen.io/foxdonut/pen/ZKOomr?editors=0010)
 - [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
 

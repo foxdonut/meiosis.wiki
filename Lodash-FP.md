@@ -2,13 +2,12 @@
 
 In this part of Meiosis, we will look at different strategies for model updates and nesting
 components. Keep in mind that Meiosis is very flexible; you can use plain mutation for model
-updates if that suits you. You can write your own nesting function if you do not wish to add a
-library dependency. That being said, let's explore some libraries that can make model updates and
-nesting quite elegant.
+updates if that suits you. That being said, let's explore some libraries that can make model
+updates and nesting quite elegant.
 
 ## Resources
 
-- [codepen for this section](https://codepen.io/foxdonut/pen/RVRGXW?editors=0010)
+- [code for this section](http://plnkr.co/edit/qNkSi1?p=preview)
 - [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
 
 ## Curried Functions

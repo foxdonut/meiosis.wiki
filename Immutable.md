@@ -14,7 +14,7 @@ map and filter without creating intermediate representations.
 
 ## Resources
 
-- [codepen for this section](https://codepen.io/foxdonut/pen/ybNaow?editors=0010)
+- [code for this section](http://plnkr.co/edit/H2sLtL?p=preview)
 - [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
 
 ## Immutable.js is Different

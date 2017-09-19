@@ -12,7 +12,7 @@ code is relatively simple, so we're only scratching the surface of what Partial 
 
 ## Resources
 
-- [codepen for this section](https://codepen.io/foxdonut/pen/ZKQrwb?editors=0010)
+- [code for this section](http://plnkr.co/edit/4NpzEq?p=preview)
 - [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
 
 ## Setting Values with a Lens

@@ -5,9 +5,7 @@ You can use your preferred routing library with Meiosis. In this section, we'll 
 
 ## Resources
 
-- [screencast for this section](https://youtu.be/gFm9Lr9IsJ0)
-[![screencast: Mithril Router](https://img.youtube.com/vi/gFm9Lr9IsJ0/0.jpg)](https://www.youtube.com/watch?v=gFm9Lr9IsJ0)
-- [code for this section](http://plnkr.co/edit/TNeKRL?p=preview)
+- [code for this section](http://plnkr.co/edit/LDefSR?p=preview)
 - [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
 
 ## The Mithril Sweet Spot

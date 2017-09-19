@@ -15,8 +15,6 @@
   1. [Partial Lenses](Partial-Lenses)
   1. [Immutable.js](Immutable)
 - Part 4: Routing
-  1. [Page Navigation](Page-Navigation)
-  1. [Adding Routes](Adding-Routes)
-  1. [Route Sync](Route-Sync)
+  1. [Routing](Routing)
   1. [Universal-Router](Universal-Router)
   1. [Mithril Router](Mithril-Router)

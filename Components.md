@@ -4,7 +4,7 @@ In this section, we'll look at structuring code into components.
 
 ## Resources
 
-- [codepen for this section](https://codepen.io/foxdonut/pen/QpojJg?editors=0010)
+- [code for this section](https://codepen.io/foxdonut/pen/QpojJg?editors=0010)
 - [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
 
 ## Components are plain objects and functions

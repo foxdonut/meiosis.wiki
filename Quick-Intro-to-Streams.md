@@ -10,7 +10,7 @@ of the code does _not_ depend on streams.
 
 - [screencast for this section](https://youtu.be/ScZkfNtQ58A)
 [![screencast: Quick Introduction to Streams](https://img.youtube.com/vi/ScZkfNtQ58A/0.jpg)](https://www.youtube.com/watch?v=ScZkfNtQ58A)
-- [codepen for this section](https://codepen.io/foxdonut/pen/VpgrLg?editors=0010)
+- [code for this section](https://codepen.io/foxdonut/pen/VpgrLg?editors=0010)
 - [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
 
 ## A Flyd on the Wall

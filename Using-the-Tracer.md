@@ -7,7 +7,7 @@ Let's add the tracer to our [previous example](Components).
 
 ## Resources
 
-- [codepen for this section](http://codepen.io/foxdonut/pen/oZVWEo?editors=0010)
+- [code for this section](http://codepen.io/foxdonut/pen/oZVWEo?editors=0010)
 - [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
 
 ## Tracing Streams

@@ -11,7 +11,7 @@ code that wires up a reactive loop through which our data will flow, and by whic
 
 ## Resources
 
-- [codepen for this section](https://codepen.io/foxdonut/pen/ryPWKm?editors=0010)
+- [code for this section](https://codepen.io/foxdonut/pen/ryPWKm?editors=0010)
 - [code for all wiki examples](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/)
 
 ## The Top-Level Model

@@ -73,7 +73,7 @@ The view renders the temperature value with `model.value` and calls the
 
 ## The Meiosis Setup
 
-So far, we've written _application_ code, code that defines the model and the view. In this section, we'll write `setup`
+So far, we've written _application_ code, code that defines the model and the view. In this section, we'll write _setup_
 code, which is something that we only need to do once in an application. We'll set up a stream for model updates,
 produce a stream of models, and render the views:
 
@@ -126,5 +126,4 @@ of streams is _simple_ and _minimal_. We do not need to use stream operators any
 
 ## Up Next
 
-Next, we'll look at one way of structuring code, with [model, actions, and views](Model-Actions-Views).
-
+Next, we'll look at structuring code into [components](Components).

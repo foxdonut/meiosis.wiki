@@ -1,5 +1,7 @@
 # Universal Router
 
+**WARNING: this article needs an update. I will update it ASAP!**
+
 [So far](Route-Sync), we've been using [url-mapper](https://github.com/cerebral/url-mapper),
 but you are free to use the routing library of your choice. To that point, let's try a
 different library, namely [Universal Router](https://www.kriasoft.com/universal-router/).
@@ -86,5 +88,5 @@ any changes.
 
 ## Up Next
 
-In the [last section](Mithril-Router) of Routing, we will look at
-[Mithril](http://mithril.js.org) because it comes with its own routing API.
+In the last section of Routing, we will look at
+[Mithril](Mithril-Router) because it comes with its own routing API.

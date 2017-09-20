@@ -1,5 +1,7 @@
 # Partial Lenses
 
+**WARNING: this article needs an update. I will update it ASAP!**
+
 We [previously](Ramda) looked at [Ramda](http://ramdajs.com) for writing code in functional
 programming style. In doing so, we used [lenses](http://ramdajs.com/docs/#lens) to target a
 property or path when updating the model. The
@@ -105,5 +107,5 @@ general-purpose functions provided by Ramda.
 
 ## Up Next
 
-[Immutable.js](https://facebook.github.io/immutable-js/) is the model library we'll explore in the
-[last section](Immutable) of this part of the Meiosis tutorial.
+[Immutable.js](Immutable) is the model library we'll explore in the last section of this
+part of the Meiosis tutorial.

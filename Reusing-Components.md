@@ -110,4 +110,4 @@ own model, without being aware of where they are nested.
 ## Up Next
 
 Our nesting works fine, but there is a lot of repetition of the `air` and `water` paths in our code.
-[Next](Eliminating-Path-Repetition), we'll look at how to eliminate this path repetition.
+Next, we'll look at how to [eliminate this path repetition](Eliminating-Path-Repetition).

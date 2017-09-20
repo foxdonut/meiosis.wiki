@@ -1,5 +1,7 @@
 # Lodash FP
 
+**WARNING: this article needs an update. I will update it ASAP!**
+
 In this part of Meiosis, we will look at different strategies for model updates and nesting
 components. Keep in mind that Meiosis is very flexible; you can use plain mutation for model
 updates if that suits you. That being said, let's explore some libraries that can make model
@@ -218,5 +220,5 @@ style code.
 
 ## Up Next
 
-Having learned these functional programming concepts, [next](Ramda) we'll look at
-[Ramda](http://ramdajs.com), another library with excellent functional programming support.
+Having learned these functional programming concepts, next we'll look at
+[Ramda](Ramda), another library with excellent functional programming support.

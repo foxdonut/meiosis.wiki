@@ -1,5 +1,7 @@
 # Page Navigation
 
+**WARNING: this article needs an update. I will update it ASAP!**
+
 In this part of the Meiosis tutorial, we will look at routing. We'll use a simple page
 navigation example. In this section, we'll begin by looking at how to navigate from one page to
 another, without using any routes. Adding routes will come in the [next section](Adding-Routes).
@@ -380,4 +382,4 @@ call the same function, but again, we'll be converting the links to use routes. 
 
 ## Up Next
 
-In the [next section](Adding-Routes), we'll add routes to our example.
+In the next section, we'll try a different routing library, [Universal Router](Universal-Router).

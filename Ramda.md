@@ -1,5 +1,7 @@
 # Ramda
 
+**WARNING: this article needs an update. I will update it ASAP!**
+
 In the [previous section](Lodash-FP), we looked at
 [Lodash-FP](https://github.com/lodash/lodash/wiki/FP-Guide) to improve our model and nesting
 functions. We used curried, data-last functions and point-free style.
@@ -160,5 +162,4 @@ concepts.
 
 ## Up Next
 
-In the [next section](Partial-Lenses), we'll look at using
-[Partial Lenses](https://github.com/calmm-js/partial.lenses).
+In the next section, we'll look at using [Partial Lenses](Partial-Lenses).

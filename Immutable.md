@@ -1,5 +1,7 @@
 # Immutable.js
 
+**WARNING: this article needs an update. I will update it ASAP!**
+
 [Immutable.js](https://facebook.github.io/immutable-js/) provides many immutable
 [persistent data structures](https://en.wikipedia.org/wiki/Persistent_data_structure).
 
@@ -126,3 +128,8 @@ const nestComponent = (create, update, path) => {
 updates.
 - One drawback is that views and other code now need to use `.get` and `.getIn` to read data,
 instead of the plain JavaScript object dot notation.
+
+## Up Next
+
+This concludes the model and nesting strategy part of the Meiosis tutorial. In the next part,
+we look at [Routing](Routing).

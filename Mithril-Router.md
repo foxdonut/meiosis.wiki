@@ -1,5 +1,7 @@
 # Mithril Router
 
+**WARNING: this article needs an update. I will update it ASAP!**
+
 You can use your preferred routing library with Meiosis. In this section, we'll look at using
 [Mithril](http://mithril.js.org) and its [router](https://mithril.js.org/route.html).
 

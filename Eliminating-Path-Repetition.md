@@ -20,6 +20,4 @@ _More to come._
 
 ## Up Next
 
-This completes the part of Meiosis covering components. In the next part, we'll look at alternative
-strategies for nesting models: [Lodash FP](Lodash-FP), [Ramda](Ramda), [Partial Lenses](Partial-Lenses),
-and [Immutable](Immutable).
+In the next article, we will look at [Computed Properties](Computed-Properties).

@@ -9,6 +9,7 @@
 - Part 2: Reusable Components
   1. [Reusing Components](Reusing-Components)
   1. [Eliminating Path Repetition](Eliminating-Path-Repetition)
+  1. [Computed Properties](Computed-Properties)
 - Part 3: Model and Nesting Strategies
   1. [Lodash FP](Lodash-FP)
   1. [Ramda](Ramda)

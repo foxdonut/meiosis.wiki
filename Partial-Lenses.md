@@ -1,7 +1,5 @@
 # Partial Lenses
 
-**WARNING: this article needs an update. I will update it ASAP!**
-
 We [previously](Ramda) looked at [Ramda](http://ramdajs.com) for writing code in functional
 programming style. In doing so, we used [lenses](http://ramdajs.com/docs/#lens) to target a
 property or path when updating the model. The
@@ -28,35 +26,26 @@ import * as L from "partial.lenses";
 To set a value on the model, we can use `L.set`:
 
 ```javascript
-editEntryValue: value => update(model => L.set("value", value, model))
+editDate: evt => update(model => L.set("date", evt.target.value, model))
 ```
 
 As with Ramda, Partial Lenses' functions are curried and data last. We can reduce the above
 using the point-free form:
 
 ```javascript
-editEntryValue: value => update(L.set("value", value))
+editDate: evt => update(L.set("date", evt.target.value))
 ```
 
-Since `value` is passed last in `L.set("value", value)` and the result of that is passed to
+Since `evt.target.value` is passed last in `L.set` and the result of that is passed to
 `update`, we can use function composition:
 
 ```javascript
-editEntryValue: R.compose(update, L.set("value"))
+editDate: R.compose(update, L.set("date"), L.get(["target", "value"]))
 ```
 
 Notice that we are using `compose` from Ramda. Partial Lenses is focused (no pun intended) on
 lenses and other _optics_, and does not necessarily aim to replace all the general-purpose
 functions provided by Ramda. It makes sense to use Partial Lenses combined with Ramda.
-
-When the property to set is more than one level down, make sure to pass an array to `L.set`.
-For example, to reset the top-level model's `entry.value` and `date.value` to blank after saving,
-we use:
-
-```javascript
-update(L.set(["entry", "value"], ""))
-update(L.set(["date", "value"], ""))
-```
 
 ## Updating Values with a Lens
 
@@ -72,22 +61,6 @@ increase: value => update(L.modify("value", R.add(value)))
 // Using function composition
 increase: R.compose(update, L.modify("value"), R.add))
 ```
-
-Using `L.modify` and function composition, we can write our nesting functions as follows:
-
-```javascript
-const nest = (update, path) => R.compose(update, L.modify(path));
-
-const nestComponent = (create, update, path) => {
-   const view = create(nest(update, path));
-
-   // return model => view(L.get(path, model));
-   return R.compose(view, L.get(path));
- };
-```
-
-As you can see, this is very similar to what we did with [Lodash-FP](Lodash-FP)
-and [Ramda](Ramda).
 
 ## And Much More
 

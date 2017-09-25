@@ -29,24 +29,31 @@ And again, keep in mind that this is not a requirement for using Meiosis.
 With Lodash-FP, we used `_.set`:
 
 ```javascript
-editEntryValue: value => update(_.set("value", value))
+editDate: evt => update(_.set("date", evt.target.value))
 ```
 
 The equivalent function in Ramda is `assoc`:
 
 ```javascript
-editEntryValue: value => update(R.assoc("value", value))
+editDate: evt => update(R.assoc("date", evt.target.value))
 ```
 
-The above is short for `value => update(model => R.assoc("value", value, model))`.
+The above is short for `update(model => R.assoc("date", evt.target.value, model))`.
 Since `R.assoc` is curried and data-last, we were able to write the code in point-free style.
 
-We could go one step further. Notice that our function takes a `value` and passes it to
-`R.assoc("value", value)` which is data-last, and passes the result to `update()`. This is
-function composition. We can use `R.compose` to write our function as follows:
+We could go one step further. Notice that our function takes `evt` and pass `evt.target.value` to
+`R.assoc("date", evt.target.value)` which is data-last, and passes the result to `update()`.
+
+We can describe this as the following steps:
+
+- extract `target.value` from `evt`
+- pass the result to `R.assoc("date")`
+- pass the result to `update()`
+
+We can achieve this using function composition, `R.compose` to write our function as follows:
 
 ```javascript
-editEntryValue: R.compose(update, R.assoc("value"))
+editDate: R.compose(update, R.assoc("date"), R.path(["target", "value"]))
 ```
 
 `R.compose` calls functions right-to-left, passing the result of one function to the next.
@@ -101,57 +108,6 @@ increase: R.compose(update, R.over(R.lensProp("value")), R.add)
 These functional programming constructs can be very nice, but perhaps harder to decipher when
 we're not used to them. It's up to you to decide how "far" to go. The more concise form is
 arguably more elegant, but less explicit as to what is going on.
-
-## Nesting Functions
-
-Our nesting function applies the model update to a nested path:
-
-```javascript
-const nest = (update, path) => modelUpdate =>
-  update(model => {
-    model[path] = modelUpdate(model[path]);
-    return model;
-  });
-```
-
-Putting together `R.lensPath`, `R.over`, `R.compose`, and point-free, we can write:
-
-```javascript
-const nest = (update, path) =>
-  modelUpdate => update(model => R.over(R.lensPath(path), modelUpdate, model)));
-
-const nest = (update, path) =>
-  modelUpdate => update(R.over(R.lensPath(path), modelUpdate)));
-
-const nest = (update, path) =>
-  modelUpdate => R.compose(update, R.over(R.lensPath(path)))(modelUpdate);
-
-const nest = (update, path) =>
-  R.compose(update, R.over(R.lensPath(path)));
-```
-
-Similarly, we can write our `nestComponent` function:
-
-```javascript
-const nestComponent = (create, update, path) => {
-  const view = create(nest(update, path));
-
-  // return model => view(R.path(path, model));
-  // return model => R.compose(view, R.path(path))(model);
-  return R.compose(view, R.path(path));
-};
-```
-
-We can now use our `nestComponent` function by specifying the path as an array:
-
-```javascript
-entry: nestComponent(entry.create, update, ["entry"]),
-date: nestComponent(date.create, update, ["date"]),
-temperature: {
-  air: nestComponent(temperature.create, update, ["temperature", "air"]),
-  water: nestComponent(temperature.create, update, ["temperature", "water"])
-}
-```
 
 ## Principles / Takeaways
 

@@ -1,7 +1,5 @@
 # Immutable.js
 
-**WARNING: this article needs an update. I will update it ASAP!**
-
 [Immutable.js](https://facebook.github.io/immutable-js/) provides many immutable
 [persistent data structures](https://en.wikipedia.org/wiki/Persistent_data_structure).
 
@@ -48,31 +46,20 @@ To create an Immutable model, we can use the `fromJS` function from our top-leve
 component:
 
 ```javascript
-const app = {
-  model: () => Immutable.fromJS({
-    entry: entry.model(),
-    date: date.model(),
-    temperature: {
-      air: temperature.model("Air"),
-      water: temperature.model("Water")
-    },
-    saved: ""
-  }),
-  //...
-};
+const initialModel = Immutable.fromJS(app.model());
 ```
 
 Having done that, every object in the model is now an Immutable object. In our views, we can
 no longer read values from the model as plain JavaScript objects:
 
 ```html
-<span>model.saved</span>
+<span>model.value</span>
 ```
 
 Instead, we need to use the `get` method:
 
 ```html
-<span>{model.get("saved")}</span>
+<span>{model.get("value")}</span>
 ```
 
 For nested properties such as `model.entry.value`, we use `getIn` with an array:
@@ -103,23 +90,6 @@ value => model.set("value", value)
 // The code below won't work as the point-free form of the above.
 model.set("value")
 ```
-
-## Nesting Functions
-
-For writing our nesting functions, we can use `updateIn`, which works similarly to Lodash's
-`_.update`, Ramda's `R.over` combined with `R.lensPath`, and Partial Lenses' `L.modify`:
-
-```javascript
-const nest = (update, path) => modelUpdate =>
-  update(model => model.updateIn(path, modelUpdate));
-
-const nestComponent = (create, update, path) => {
-  const view = create(nest(update, path));
-  return model => view(model.getIn(path));
-};
-```
-
-[Here](https://codepen.io/foxdonut/pen/ybNaow?editors=0010) is the full code for this example.
 
 ## Principles / Takeaways
 

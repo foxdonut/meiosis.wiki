@@ -2,7 +2,7 @@
 
 **WARNING: this article needs an update. I will update it ASAP!**
 
-[So far](Route-Sync), we've been using [url-mapper](https://github.com/cerebral/url-mapper),
+[So far](Routing), we've been using [url-mapper](https://github.com/cerebral/url-mapper),
 but you are free to use the routing library of your choice. To that point, let's try a
 different library, namely [Universal Router](https://www.kriasoft.com/universal-router/).
 

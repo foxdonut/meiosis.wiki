@@ -53,7 +53,7 @@ keeping routes in sync.
 
 ## Route Sync
 
-In the [previous section](Route-Sync), we wrote a `routeSync` function that determined what
+In the [previous section](Routing), we wrote a `routeSync` function that determined what
 the current route should be based on the page id, and set the browser's location bar to
 that route if it did not match. We built a reverse lookup `routeMap` to achieve this.
 

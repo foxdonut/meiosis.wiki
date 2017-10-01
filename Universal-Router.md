@@ -1,7 +1,5 @@
 # Universal Router
 
-**WARNING: this article needs an update. I will update it ASAP!**
-
 [So far](Routing), we've been using [url-mapper](https://github.com/cerebral/url-mapper),
 but you are free to use the routing library of your choice. To that point, let's try a
 different library, namely [Universal Router](https://www.kriasoft.com/universal-router/).
@@ -14,39 +12,41 @@ different library, namely [Universal Router](https://www.kriasoft.com/universal-
 ## Creating Routes
 
 With Universal Router, we can create routes with the same patterns as before, such as
-`/books/:id` for parameters and `/coffee/:id?` for optional parameters. Further, we can
+`/beer/:id` for parameters and `/coffee/:id?` for optional parameters. Further, we can
 create _nested_ routes by using `children` so that all the child routes are prefixed
 with the parent route:
 
 `router.js`
 ```javascript
-import UniversalRouter from "universal-router";
+export const createRouter = navigation => {
+  const wrap = action => ctx => {
+    action(ctx.params);
+    return true;
+  };
 
-const display = page => ctx => page.display(update, ctx.params);
+  const routes = [
+    { path: "/", name: pages.home.id, action: wrap(navigation.navigateToHome) },
+    { path: "/coffee/:id?", name: pages.coffee.id, action: wrap(navigation.navigateToCoffee) },
+    { path: "/beer", children: [
+      { path: "/", name: pages.beer.id, action: wrap(navigation.navigateToBeer) },
+      { path: "/:id", name: pages.beerDetails.id, action: wrap(navigation.navigateToBeerDetails) }
+    ]}
+  ];
 
-const routes = [
-  { path: "/", name: home.page.id, action: display(home) },
-  { path: "/coffee/:id?", name: coffee.page.id, action: display(coffee) },
-  { path: "/books", children: [
-    { path: "/", name: books.page.id, action: display(books) },
-    { path: "/:id", name: bookSummary.page.id, action: display(bookSummary) },
-    { path: "/:id/details", name: bookDetails.page.id, action: display(bookDetails) }
-  ]}
-];
+  const router = new UniversalRouter(routes);
 
-const router = new UniversalRouter(routes);
+  const resolveRoute = () => {
+    const route = document.location.hash.substring(1);
+    router.resolve(route);
+  };
 
-const resolveRoute = () => {
-  const route = document.location.hash.substring(1);
-  router.resolve(route);
+  window.onpopstate = resolveRoute;
 };
-
-window.onpopstate = resolveRoute;
 ```
 
 As you can see, because each route has its own `action`, we only need to call
 `router.resolve(route)` and the action is automatically triggered. Using `children`, we
-avoid having to repeat `/books` three times.
+avoid having to repeat `/beer` three times.
 
 Finally, notice that each route has a `name` property with the page id. We'll use that for
 keeping routes in sync.

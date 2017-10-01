@@ -1,7 +1,9 @@
 # Page Navigation
 
-In this part of the Meiosis tutorial, we will look at routing. We'll use a simple page
-navigation example.
+In this part of the Meiosis tutorial, we will look at routing. We'll use the simple page
+navigation example shown below.
+
+[[https://github.com/foxdonut/meiosis/wiki/routing-example.gif|alt=Routing Example]]
 
 ## Resources
 

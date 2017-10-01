@@ -1,7 +1,5 @@
 # Mithril Router
 
-**WARNING: this article needs an update. I will update it ASAP!**
-
 You can use your preferred routing library with Meiosis. In this section, we'll look at using
 [Mithril](http://mithril.js.org) and its [router](https://mithril.js.org/route.html).
 
@@ -12,7 +10,8 @@ You can use your preferred routing library with Meiosis. In this section, we'll 
 
 ## The Mithril Sweet Spot
 
-There are [many virtual DOM libraries](https://vdom-benchmark.github.io/vdom-benchmark/) out there.
+There are
+[many virtual DOM libraries](https://rawgit.com/krausest/js-framework-benchmark/master/webdriver-ts-results/table.html) out there.
 Meiosis is purposely flexible and decoupled such that it is easy to use with your preferred virtual
 DOM library.
 
@@ -36,9 +35,7 @@ Nevertheless, it's worth looking at how to use Mithril's router with Meiosis sin
 may not be of concern to you, and you might like not having to add a router library dependency
 to your project if you are already using Mithril.
 
-Finally, note that you can of course use Mithril _and_ another router; see
-[this example](https://github.com/foxdonut/meiosis-examples/tree/master/examples/wiki/part-05/04)
-which uses Mithril and Universal Router.
+Finally, note that you can of course use Mithril _and_ another router.
 
 ## Meiosis Setup with Mithril
 
@@ -76,9 +73,9 @@ Normally, using `m.route` looks like this:
 m.route(element, "/", {
   "/": HomeComponent,
   "/coffee/:id": CoffeeComponent,
-  "/books/:id": {
+  "/beer/:id": {
     onmatch: params => { /* do something with params */ },
-    render: () => m("div", "Books")
+    render: () => m("div", "Beer")
   }
 })
 ```
@@ -110,12 +107,11 @@ export const createRouter = update => {
   const stub = document.createElement("div");
 
   const routes = {
-    "/": home,
-    "/coffee": coffee,
-    "/coffee/:id": coffee,
-    "/books": books,
-    "/books/:id": bookSummary,
-    "/books/:id/details": bookDetails
+    "/": { id: pages.home.id, action: navigation.navigateToHome },
+    "/coffee": { id: pages.coffee.id, action: navigation.navigateToCoffee },
+    "/coffee/:id": { id: pages.coffee.id, action: navigation.navigateToCoffee },
+    "/beer": { id: pages.beer.id, action: navigation.navigateToBeer },
+    "/beer/:id": { id: pages.beerDetails.id, action: navigation.navigateToBeerDetails }
   };
 
   const routeResolvers = Object.keys(routes).reduce((acc, next) => {

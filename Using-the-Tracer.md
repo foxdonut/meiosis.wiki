@@ -90,5 +90,5 @@ units from the model! We'll be fixing that in the next part.
 
 ## Up Next
 
-This concludes the first part of the Meiosis tutorial. In the second part, we'll discuss
-[reusable components](Reusing-Components).
+Let's take a step back and summarize what we've learned by looking at the [Meiosis Goals](Goals).
+

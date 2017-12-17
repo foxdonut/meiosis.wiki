@@ -6,6 +6,7 @@
   1. [The Fundamental Setup](The-Fundamental-Setup)
   1. [Components](Components)
   1. [Using the Meiosis Tracer](Using-the-Tracer)
+  1. [Meiosis Goals](Goals)
 - Part 2: Reusable Components
   1. [Reusing Components](Reusing-Components)
   1. [Eliminating Path Repetition](Eliminating-Path-Repetition)

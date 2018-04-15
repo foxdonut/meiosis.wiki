@@ -100,7 +100,7 @@ export const createRouter = update => {
   const noRender = () => null;
 
   const createRouteResolver = component => ({
-    onmatch: params => component.display(update, params),
+    onmatch: params => component.action(params),
     render: noRender
   });
 
@@ -126,7 +126,7 @@ export const createRouter = update => {
 ```
 
 The `createRouteResolver` function takes a component and returns a RouteResolver with an
-`onmatch` function that will call the component's `display` function to navigate to that page
+`onmatch` function that will call the component's `action` function to navigate to that page
 when the route changes. To satisfy Mithril, the RouteResolver also has a `render` function
 present. It simply returns `null`.
 
@@ -137,7 +137,7 @@ that we have to specify `/coffee` and `/coffee/:id` separately since Mithril's r
 support optional parameters.
 
 Finally, we call `m.route` with a dummy DOM element, the default route, and our route resolvers.
-Now, route changes will navigate to the corresponding page by calling `component.display` and
+Now, route changes will navigate to the corresponding page by calling `component.action` and
 using our Meiosis setup. `m.route` will just render nothing into the dummy DOM element.
 
 ## Route Sync

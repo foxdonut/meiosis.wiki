@@ -18,7 +18,8 @@ of the code does _not_ depend on streams.
 In Meiosis, I use [Flyd](https://github.com/paldepind/flyd) because it is just like the use of streams in Meiosis:
 _minimal_ and _simple_. If you use [Mithril](https://mithril.js.org), then
 [Mithril Streams](https://mithril.js.org/stream.html) work just as well. If you already know another stream library,
-using it should not be a problem either.
+using it should not be a problem either. Finally, you can also write your own stream implementation with just a handful
+of lines of code, as demonstrated [in the Meiosis tutorial](http://meiosis.js.org/tutorial/05-stream-mithril.html).
 
 ## Page Setup
 

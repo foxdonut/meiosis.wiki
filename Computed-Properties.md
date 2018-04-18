@@ -27,6 +27,7 @@ export const createTemperature = update => {
 
     return model;
   };
+};
 ```
 
 In our temperature component model, we've added a `comment` property. When the temperature

@@ -13,8 +13,9 @@ I use the term "components", which means many different things to different peop
 frameworks, and libraries.
 
 I want to make it clear before going further that what I refer to in Meiosis as "components" are really just
-plain objects and functions. Simple functions, or functions that return other functions, but just functions nonetheless. There's no hidden behaviour and nothing magical. Most importantly, _you_
-decide how you want to structure components.
+plain objects and functions. Simple functions, or functions that return other functions, but just functions
+nonetheless. There's no hidden behaviour and nothing magical. Most importantly, _you_ decide how you want to
+structure components.
 
 I use "components" because "objects" and "functions" are too generic. I call "components" the building
 blocks that are assembled together to create a web application.
@@ -54,13 +55,13 @@ export const createActions = update => ({
       return model;
     }),
 
-  increase: amount => () =>
+  increase: amount => _evt =>
     update(model => {
       model.value = model.value + amount;
       return model;
     }),
 
-  changeUnits: () => update(model => {
+  changeUnits: _evt => update(model => {
     if (model.units === "C") {
       model.units = "F";
       model.value = Math.round( model.value * 9 / 5 + 32 );
@@ -115,9 +116,8 @@ import { createTemperature } from "./temperature";
 
 const update = flyd.stream();
 const temperature = createTemperature(update);
-const initialModel = temperature.model();
-const applyUpdate = (model, modelUpdate) => modelUpdate(model);
-const models = flyd.scan(applyUpdate, initialModel, update);
+const models = flyd.scan((model, func) => func(model),
+  temperature.model(), update);
 
 const element = document.getElementById("app");
 models.map(model => ReactDOM.render(temperature.view(model), element));

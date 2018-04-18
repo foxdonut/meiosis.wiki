@@ -23,7 +23,7 @@ Let's build a simple example where we have a Temperature value that we can incre
 our example is:
 
 ```javascript
-const initialModel = {
+{
   value: 20
 };
 ```
@@ -65,8 +65,8 @@ const createView = actions => model => (
 );
 ```
 
-I am using React in this example, but this will work just as well with a React alternative (Preact, Inferno), or any
-other virtual DOM library (Mithril, Snabbdom, etc.)
+I am using React in this example, but this will work just as well with a React alternative (Preact, Inferno), any
+other virtual DOM library (Mithril, Snabbdom, etc.), or also other libraries such as lit-html and hyperHTML.
 
 The view renders the temperature value with `model.value` and calls the
 `increase` action when the user clicks on the button.
@@ -79,8 +79,8 @@ produce a stream of models, and render the views:
 
 ```javascript
 const update = flyd.stream();
-const applyUpdate = (model, modelUpdate) => modelUpdate(model);
-const models = flyd.scan(applyUpdate, initialModel, update);
+const models = flyd.scan((model, func) => func(model),
+  { value: 20 }, update);
 
 const view = createView(createActions(update));
 const element = document.getElementById("app");
@@ -91,11 +91,11 @@ The code above is the fundamental Meiosis setup:
 
 - `update` is a stream of model updates: that is, a stream of functions that get the current model and return the
 updated model.
-- `applyUpdate` is the function that we pass to `scan`. Remember that this function always gets the latest,
-_accumulated_ value and the _next_ value. Here, the _accumulated_ value is the model, and the _next_ value is the
-function that updates the model (named the `modelUpdate` function). To produce the resulting _accumulated_ value, we
-simply return the result of calling `modelUpdate(model)`. It's as simple as that.
-- `models` is a stream of models, which we obtain using `scan` with our `applyUpdate` function, the initial model,
+- we pass an accumulator function to `scan`. Remember that this function always gets the latest, _accumulated_
+value and the _next_ value. Here, the _accumulated_ value is the model, and the _next_ value is the function that
+updates the model (named `func`). To produce the resulting _accumulated_ value, we simply return the result of
+calling `func(model)`. It's as simple as that.
+- `models` is a stream of models, which we obtain using `scan` with our accumulator function, the initial model,
 and the `update` stream.
 - every time a new model is produced, we want to re-render the view. We achieve that by calling `models.map` and
 passing a function that passes the model to the view function, and renders the result.
@@ -121,8 +121,9 @@ views just call actions, and actions call `update` as a regular function.
 - The `models` stream results from a simple `scan`, and the re-rendering of the view is achieved with `map`. The use
 of streams is _simple_ and _minimal_. We do not need to use stream operators anywhere else in the code.
 - Views are just functions of `(model)`.
-- The only dependencies are a stream library of your choice, and a virtual DOM library of your choice.
-- Meiosis is just a setup here, there is no dependency on a Meiosis library.
+- The only dependencies are a virtual DOM library of your choice, and a stream library of your choice - or, write
+your own, as demonstrated [in the Meiosis tutorial](http://meiosis.js.org/tutorial/05-stream-mithril.html).
+- Meiosis is just a pattern setup. There is no dependency on a Meiosis library.
 
 ## Up Next
 

@@ -14,7 +14,6 @@
   1. [Lodash FP](Lodash-FP)
   1. [Ramda](Ramda)
   1. [Partial Lenses](Partial-Lenses)
-  1. [Immutable.js](Immutable)
 - Part 4: Routing
   1. [Routing](Routing)
   1. [Universal-Router](Universal-Router)

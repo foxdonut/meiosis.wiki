@@ -80,5 +80,5 @@ general-purpose functions provided by Ramda.
 
 ## Up Next
 
-[Immutable.js](Immutable) is the model library we'll explore in the last section of this
-part of the Meiosis tutorial.
+This concludes the model and nesting strategy part of the Meiosis tutorial. In the next part, we
+look at [Routing](Routing).
